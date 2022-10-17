@@ -9,3 +9,19 @@ Hello Reevolt
 Test de référence
 hdhtdy
 ## Backend
+
+
+# External-APIs
+
+## Jackpot API
+
+
+<!-- theme: info -->
+
+> #### Contacts
+>
+> Hélène GOUNOT
+>
+> Marion LANOT 6
+
+### Accès API
